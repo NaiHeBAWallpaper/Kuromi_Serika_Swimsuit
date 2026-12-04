@@ -1,3 +1,5 @@
+![Kuromi Serika (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Kuromi Serika (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
